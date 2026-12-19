@@ -19,7 +19,7 @@ bstnnx_run --config configs/c1200/mobilenetv2-cls-c1200/classify.yaml
 
 ## 编译配置
 
-| 芯片 | 包目录 | 配置 | 浮点模型（`model_path`） | 随附 | 校准输入 |
+| 平台 | 包目录 | 配置 | 浮点模型（`model_path`） | 随附 | 校准输入 |
 |-|-|-|-|-|-|
-| A1000 | `mobilenetv2-cls-a1000` | [configs/a1000/mobilenetv2-cls-a1000/classify.yaml](configs/a1000/mobilenetv2-cls-a1000/classify.yaml) | `./assets/mobilenetv2-cls/mobilenetv2-cls.onnx` | 是 | `./calibration_npy/mobilenetv2-cls` |
-| C1200 | `mobilenetv2-cls-c1200` | [configs/c1200/mobilenetv2-cls-c1200/classify.yaml](configs/c1200/mobilenetv2-cls-c1200/classify.yaml) | `./assets/mobilenetv2-cls/mobilenetv2-cls.onnx` | 是 | `./calibration_npy/mobilenetv2-cls` |
+| NX-3000-D008-M | `mobilenetv2-cls-a1000` | [configs/a1000/mobilenetv2-cls-a1000/classify.yaml](configs/a1000/mobilenetv2-cls-a1000/classify.yaml) | `./assets/mobilenetv2-cls/mobilenetv2-cls.onnx` | 是 | `./calibration_npy/mobilenetv2-cls` |
+| NX-5000-D016-M | `mobilenetv2-cls-c1200` | [configs/c1200/mobilenetv2-cls-c1200/classify.yaml](configs/c1200/mobilenetv2-cls-c1200/classify.yaml) | `./assets/mobilenetv2-cls/mobilenetv2-cls.onnx` | 是 | `./calibration_npy/mobilenetv2-cls` |
